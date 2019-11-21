@@ -44,4 +44,9 @@ View に対して渡す Model も同時に返すことができます。<br>
 
 
 ■参考URL<br>
-https://qiita.com/TEBASAKI/items/267c261db17f178e33eb <br>
+- Spring Boot解説第18回(基本編：Controllerとは)
+
+https://qiita.com/TEBASAKI/items/267c261db17f178e33eb
+- SpringにおけるModelとModelAndViewの違い
+
+https://reasonable-code.com/model-modelandview/
